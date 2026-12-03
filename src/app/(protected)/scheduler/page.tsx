@@ -837,14 +837,23 @@ export default function SchedulerPage() {
     return Array.from(map.values()).sort((a, b) => b.assignments.length - a.assignments.length);
   }, [beds]);
 
+  // Helper to sort bed codes cleanly (regular numbered beds first, then TU beds)
+  const compareBedCodes = (codeA: string, codeB: string) => {
+    const isTuA = /^TU\d+/i.test(codeA.trim());
+    const isTuB = /^TU\d+/i.test(codeB.trim());
+    if (isTuA !== isTuB) return isTuA ? 1 : -1;
+    const numA = parseInt(codeA.replace(/[^\d]/g, ''), 10) || 0;
+    const numB = parseInt(codeB.replace(/[^\d]/g, ''), 10) || 0;
+    if (numA !== numB) return numA - numB;
+    return codeA.localeCompare(codeB);
+  };
+
   // All patient schedules for the day (flat list, sorted by bed)
   const allPatientSchedules = useMemo(() =>
     beds.flatMap((b) => b.patientSchedules.map((ps) => ({ ps, bed: b })))
       .sort((a, b) => {
         if (a.bed.floor !== b.bed.floor) return a.bed.floor - b.bed.floor;
-        const numA = parseInt(a.bed.bedCode.replace(/[^\d]/g, ''), 10) || 0;
-        const numB = parseInt(b.bed.bedCode.replace(/[^\d]/g, ''), 10) || 0;
-        return numA - numB;
+        return compareBedCodes(a.bed.bedCode, b.bed.bedCode);
       }),
     [beds]);
 
@@ -855,11 +864,7 @@ export default function SchedulerPage() {
       map.get(b.floor)!.push(b);
     }
     map.forEach((floorBeds) => {
-      floorBeds.sort((a: BedData, b: BedData) => {
-        const numA = parseInt(a.bedCode.replace(/[^\d]/g, ''), 10) || 0;
-        const numB = parseInt(b.bedCode.replace(/[^\d]/g, ''), 10) || 0;
-        return numA - numB;
-      });
+      floorBeds.sort((a: BedData, b: BedData) => compareBedCodes(a.bedCode, b.bedCode));
     });
     return map;
   }, [beds]);

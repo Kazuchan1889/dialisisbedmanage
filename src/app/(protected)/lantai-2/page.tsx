@@ -232,12 +232,12 @@ export default function Lantai2Page() {
             {/* ===== ROW 1: TOP ===== */}
             <div style={{ display: 'flex', gap: 16, marginBottom: 16, alignItems: 'stretch' }}>
 
-              {/* KALIKS ROOM (4 Bed): T28, A29 / T27, A30 */}
+              {/* KALIKS ROOM (4 Bed): T24, A25 / T23, T26 */}
               <div className="bed-section" style={{ width: 190, padding: 12 }}>
                 <div className="bed-section-label">KALIKS ROOM (4 Bed)</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 10px' }}>
-                  {B('T28')}{B('A29')}
-                  {B('T27')}{B('A30')}
+                  {B('T24')}{B('A25')}
+                  {B('T23')}{B('T26')}
                 </div>
               </div>
 
@@ -264,18 +264,18 @@ export default function Lantai2Page() {
             {/* ===== ROW 2: BOTTOM ===== */}
             <div style={{ display: 'flex', gap: 16, alignItems: 'stretch' }}>
 
-              {/* KORTEKS ROOM (7 Bed): A26 solo, lalu A25/T20, A24/T21, T23/T22 */}
+              {/* KORTEKS ROOM (7 Bed): A22 solo, lalu A21/T16, A20/T17, T19/T18 */}
               <div className="bed-section" style={{ width: 190, padding: 12 }}>
                 <div className="bed-section-label">KORTEKS ROOM (7 Bed)</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 10px' }}>
-                  {B('A26')}<div style={{ width: 72, height: 22 }} />
-                  {B('A25')}{B('T20')}
-                  {B('A24')}{B('T21')}
-                  {B('T23')}{B('T22')}
+                  {B('A22')}<div style={{ width: 72, height: 22 }} />
+                  {B('A21')}{B('T16')}
+                  {B('A20')}{B('T17')}
+                  {B('T19')}{B('T18')}
                 </div>
               </div>
 
-              {/* MEDULA ROOM (13 Bed) */}
+              {/* MEDULA ROOM (12 Bed) */}
               <div
                 className="bed-section"
                 style={{
@@ -309,9 +309,9 @@ export default function Lantai2Page() {
                     gap: 14,
                   }}
                 >
-                  {B('T19')}
-                  {B('T18')}
-                  {B('T17')}
+                  {B('T15')}
+                  {B('T14')}
+                  {B('T13')}
 
                   {/* divider space */}
                   <div
@@ -324,9 +324,9 @@ export default function Lantai2Page() {
                     }}
                   />
 
-                  {B('T16')}
-                  {B('T15')}
-                  {B('T14')}
+                  {B('T12')}
+                  {B('T11')}
+                  {B('T10')}
                 </div>
 
                 {/* RIGHT SIDE */}
@@ -340,12 +340,12 @@ export default function Lantai2Page() {
                     gap: 14,
                   }}
                 >
+                  {B('T4')}
+                  {B('T5')}
+                  {B('T6')}
+                  {B('T7')}
                   {B('T8')}
                   {B('T9')}
-                  {B('T10')}
-                  {B('T11')}
-                  {B('T12')}
-                  {B('T13')}
                 </div>
 
                 {/* CENTER OBJECTS / WALKWAY */}
@@ -446,14 +446,14 @@ export default function Lantai2Page() {
                 </div>
               </div>
 
-              {/* PAPILA ROOM (7 Bed): [empty,T1], [T7,T2], [T6,T3], [T5,T4] */}
+              {/* PAPILA ROOM (7 Bed): [empty,T1], [T3,T2], [TU4,TU1], [TU3,TU2] */}
               <div className="bed-section" style={{ width: 190, padding: 12 }}>
                 <div className="bed-section-label">PAPILA ROOM (7 Bed)</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 10px' }}>
                   <div style={{ width: 72, height: 22 }} />{B('T1')}
-                  {B('T7')}{B('T2')}
-                  {B('T6')}{B('T3')}
-                  {B('T5')}{B('T4')}
+                  {B('T3')}{B('T2')}
+                  {B('TU4')}{B('TU1')}
+                  {B('TU3')}{B('TU2')}
                 </div>
               </div>
 

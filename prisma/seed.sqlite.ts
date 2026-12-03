@@ -20,45 +20,45 @@ const MachineStatus = {
   MAINTENANCE: 'MAINTENANCE',
 } as const;
 
-// Lantai 2 bed layout (original)
+// Lantai 2 bed layout (updated numbering)
 const lantai2Beds = [
   // Kaliks Room (4 beds)
-  { bedCode: 'T28', floor: 2, section: 'KALIKS', position: 1 },
-  { bedCode: 'A29', floor: 2, section: 'KALIKS', position: 2 },
-  { bedCode: 'T27', floor: 2, section: 'KALIKS', position: 3 },
-  { bedCode: 'A30', floor: 2, section: 'KALIKS', position: 4 },
+  { bedCode: 'T24', floor: 2, section: 'KALIKS', position: 1 },
+  { bedCode: 'A25', floor: 2, section: 'KALIKS', position: 2 },
+  { bedCode: 'T23', floor: 2, section: 'KALIKS', position: 3 },
+  { bedCode: 'T26', floor: 2, section: 'KALIKS', position: 4 },
 
   // Korteks Room (7 beds)
-  { bedCode: 'A26', floor: 2, section: 'KORTEKS', position: 1 },
-  { bedCode: 'A25', floor: 2, section: 'KORTEKS', position: 2 },
-  { bedCode: 'T20', floor: 2, section: 'KORTEKS', position: 3 },
-  { bedCode: 'A24', floor: 2, section: 'KORTEKS', position: 4 },
-  { bedCode: 'T21', floor: 2, section: 'KORTEKS', position: 5 },
-  { bedCode: 'T23', floor: 2, section: 'KORTEKS', position: 6 },
-  { bedCode: 'T22', floor: 2, section: 'KORTEKS', position: 7 },
+  { bedCode: 'A22', floor: 2, section: 'KORTEKS', position: 1 },
+  { bedCode: 'A21', floor: 2, section: 'KORTEKS', position: 2 },
+  { bedCode: 'T16', floor: 2, section: 'KORTEKS', position: 3 },
+  { bedCode: 'A20', floor: 2, section: 'KORTEKS', position: 4 },
+  { bedCode: 'T17', floor: 2, section: 'KORTEKS', position: 5 },
+  { bedCode: 'T19', floor: 2, section: 'KORTEKS', position: 6 },
+  { bedCode: 'T18', floor: 2, section: 'KORTEKS', position: 7 },
 
   // Medula Room (12 beds)
-  { bedCode: 'T19', floor: 2, section: 'MEDULA', position: 1 },
-  { bedCode: 'T18', floor: 2, section: 'MEDULA', position: 2 },
-  { bedCode: 'T17', floor: 2, section: 'MEDULA', position: 3 },
-  { bedCode: 'T16', floor: 2, section: 'MEDULA', position: 4 },
-  { bedCode: 'T15', floor: 2, section: 'MEDULA', position: 5 },
-  { bedCode: 'T14', floor: 2, section: 'MEDULA', position: 6 },
-  { bedCode: 'T8',  floor: 2, section: 'MEDULA', position: 7 },
-  { bedCode: 'T9',  floor: 2, section: 'MEDULA', position: 8 },
-  { bedCode: 'T10', floor: 2, section: 'MEDULA', position: 9 },
-  { bedCode: 'T11', floor: 2, section: 'MEDULA', position: 10 },
-  { bedCode: 'T12', floor: 2, section: 'MEDULA', position: 11 },
-  { bedCode: 'T13', floor: 2, section: 'MEDULA', position: 12 },
+  { bedCode: 'T15', floor: 2, section: 'MEDULA', position: 1 },
+  { bedCode: 'T14', floor: 2, section: 'MEDULA', position: 2 },
+  { bedCode: 'T13', floor: 2, section: 'MEDULA', position: 3 },
+  { bedCode: 'T12', floor: 2, section: 'MEDULA', position: 4 },
+  { bedCode: 'T11', floor: 2, section: 'MEDULA', position: 5 },
+  { bedCode: 'T10', floor: 2, section: 'MEDULA', position: 6 },
+  { bedCode: 'T4',  floor: 2, section: 'MEDULA', position: 7 },
+  { bedCode: 'T5',  floor: 2, section: 'MEDULA', position: 8 },
+  { bedCode: 'T6',  floor: 2, section: 'MEDULA', position: 9 },
+  { bedCode: 'T7',  floor: 2, section: 'MEDULA', position: 10 },
+  { bedCode: 'T8',  floor: 2, section: 'MEDULA', position: 11 },
+  { bedCode: 'T9',  floor: 2, section: 'MEDULA', position: 12 },
 
   // Papila Room (7 beds)
-  { bedCode: 'T1', floor: 2, section: 'PAPILA', position: 1 },
-  { bedCode: 'T7', floor: 2, section: 'PAPILA', position: 2 },
-  { bedCode: 'T2', floor: 2, section: 'PAPILA', position: 3 },
-  { bedCode: 'T6', floor: 2, section: 'PAPILA', position: 4 },
-  { bedCode: 'T3', floor: 2, section: 'PAPILA', position: 5 },
-  { bedCode: 'T5', floor: 2, section: 'PAPILA', position: 6 },
-  { bedCode: 'T4', floor: 2, section: 'PAPILA', position: 7 },
+  { bedCode: 'T1',  floor: 2, section: 'PAPILA', position: 1 },
+  { bedCode: 'T3',  floor: 2, section: 'PAPILA', position: 2 },
+  { bedCode: 'T2',  floor: 2, section: 'PAPILA', position: 3 },
+  { bedCode: 'TU4', floor: 2, section: 'PAPILA', position: 4 },
+  { bedCode: 'TU1', floor: 2, section: 'PAPILA', position: 5 },
+  { bedCode: 'TU3', floor: 2, section: 'PAPILA', position: 6 },
+  { bedCode: 'TU2', floor: 2, section: 'PAPILA', position: 7 },
 ];
 
 // Lantai 3 bed layout (matching the floor map)
