@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback } from 'react';
 import BedUnit, { isMachineDamagedOrRepaired } from '@/components/BedUnit';
+import { getBedCategory } from '@/lib/bedUtils';
 import BedModal from '@/components/BedModal';
 
 interface Bed {
@@ -78,6 +79,8 @@ export default function Lantai2Page() {
     maintenance: beds.filter((b) => b.status === 'MAINTENANCE' || isMachineDamagedOrRepaired(b.machine)).length,
     rusak: beds.filter((b) => b.machine && b.machine.status === 'MAINTENANCE').length,
     repair: beds.filter((b) => b.status === 'MAINTENANCE' || (b.machine && b.machine.status === 'AVAILABLE' && b.machine.notes && b.machine.notes.startsWith('[REPAIRED]'))).length,
+    quota: beds.filter((b) => getBedCategory(b.bedCode, 2) === 'QUOTA').length,
+    mandiri: beds.filter((b) => getBedCategory(b.bedCode, 2) === 'MANDIRI').length,
   };
 
   if (loading) {
@@ -182,6 +185,9 @@ export default function Lantai2Page() {
             <div>
               <div className="stat-card-value" style={{ fontSize: 22 }}>{beds.length}</div>
               <div className="stat-card-label">Total Bed</div>
+              <div style={{ fontSize: 11, color: '#64748b', marginTop: 2 }}>
+                Quota {stats.quota} · Mandiri {stats.mandiri}
+              </div>
             </div>
           </div>
           <div className="stat-card" style={{ padding: '14px 20px', minWidth: 160 }}>

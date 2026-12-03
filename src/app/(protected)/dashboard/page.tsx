@@ -5,6 +5,9 @@ import Link from 'next/link';
 
 interface Stats {
   totalBeds: number;
+  totalQuota: number;
+  totalMandiri: number;
+  totalBackup: number;
   occupiedBeds: number;
   availableBeds: number;
   maintenanceBeds: number;
@@ -12,8 +15,8 @@ interface Stats {
   machineMaintenance: number;
   machineRepaired: number;
   occupancyRate: number;
-  floor2: { total: number; occupied: number; available: number };
-  floor3: { total: number; occupied: number; available: number };
+  floor2: { total: number; quota: number; mandiri: number; occupied: number; available: number };
+  floor3: { total: number; quota: number; backup: number; occupied: number; available: number };
 }
 
 function OccupancyRing({ percent, size = 120 }: { percent: number; size?: number }) {
@@ -100,7 +103,7 @@ export default function DashboardPage() {
             </svg>
           ),
           iconBg: 'linear-gradient(135deg, #1e6fa6, #2d8fd6)',
-          sub: `${stats.floor2.total} Lantai 2 + ${stats.floor3.total} Lantai 3`,
+          sub: `${stats.totalQuota} Quota · ${stats.totalMandiri} Mandiri · ${stats.totalBackup} Back Up`,
         },
         {
           label: 'Tempat Tidur Terisi',
@@ -228,6 +231,14 @@ export default function DashboardPage() {
                   <span>Total Tempat Tidur</span>
                   <span className="floor-stat-value">{stats!.floor2.total}</span>
                 </div>
+                <div className="floor-stat-row" style={{ fontSize: 12, color: '#64748b', paddingLeft: 10 }}>
+                  <span>• Quota</span>
+                  <span className="floor-stat-value" style={{ color: '#1e6fa6' }}>{stats!.floor2.quota}</span>
+                </div>
+                <div className="floor-stat-row" style={{ fontSize: 12, color: '#64748b', paddingLeft: 10 }}>
+                  <span>• Mandiri</span>
+                  <span className="floor-stat-value" style={{ color: '#7c3aed' }}>{stats!.floor2.mandiri}</span>
+                </div>
                 <div className="floor-stat-row">
                   <span>Terisi</span>
                   <span className="floor-stat-value" style={{ color: '#ef4444' }}>{stats!.floor2.occupied}</span>
@@ -259,6 +270,14 @@ export default function DashboardPage() {
                 <div className="floor-stat-row">
                   <span>Total Tempat Tidur</span>
                   <span className="floor-stat-value">{stats!.floor3.total}</span>
+                </div>
+                <div className="floor-stat-row" style={{ fontSize: 12, color: '#64748b', paddingLeft: 10 }}>
+                  <span>• Quota</span>
+                  <span className="floor-stat-value" style={{ color: '#1e6fa6' }}>{stats!.floor3.quota}</span>
+                </div>
+                <div className="floor-stat-row" style={{ fontSize: 12, color: '#64748b', paddingLeft: 10 }}>
+                  <span>• Back Up</span>
+                  <span className="floor-stat-value" style={{ color: '#0284c7' }}>{stats!.floor3.backup}</span>
                 </div>
                 <div className="floor-stat-row">
                   <span>Terisi</span>
