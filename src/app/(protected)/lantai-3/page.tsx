@@ -220,9 +220,9 @@ export default function Lantai3Page() {
               <div className="bed-section" style={{ flex: 1, padding: 12, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
                 <div className="bed-section-label" style={{ textAlign: 'center', width: '100%' }}>PAPILA ROOM</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px 80px', justifyItems: 'center', width: 'fit-content' }}>
-                  {B('B33')}{B('B34')}
-                  {B('B32')}{B('B35')}
-                  {B('B31')}{B('T36')}
+                  {B('B29')}{B('B30')}
+                  {B('B28')}{B('B31')}
+                  {B('B27')}{B('B32')}
                 </div>
               </div>
 
@@ -231,8 +231,8 @@ export default function Lantai3Page() {
                 <div className="bed-section-label" style={{ textAlign: 'center', width: '100%' }}>MEDULA ROOM</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px 80px', justifyItems: 'center', width: 'fit-content' }}>
                   <div style={{ width: 72, height: 22 }} /><div style={{ width: 72, height: 22 }} />
-                  {B('T38')}{B('T39')}
-                  {B('T37')}{B('A40')}
+                  {B('T34')}{B('T35')}
+                  {B('T33')}{B('A36')}
                 </div>
               </div>
 
@@ -240,9 +240,9 @@ export default function Lantai3Page() {
               <div className="bed-section" style={{ flex: 1, padding: 12, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
                 <div className="bed-section-label" style={{ textAlign: 'center', width: '100%' }}>KORTEKS ROOM</div>
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px 80px', justifyItems: 'center', width: 'fit-content', height: '100%', minHeight: 120 }}>
-                  <div style={{ width: 72, height: 22 }} />{B('T B43')}
-                  {B('B B42')}<div style={{ width: 72, height: 22 }} />
-                  {B('A B41')}<div style={{ width: 72, height: 22 }} />
+                  <div style={{ width: 72, height: 22 }} />{B('BB39')}
+                  {B('BB38')}<div style={{ width: 72, height: 22 }} />
+                  {B('AB37')}<div style={{ width: 72, height: 22 }} />
                 </div>
               </div>
             </div>

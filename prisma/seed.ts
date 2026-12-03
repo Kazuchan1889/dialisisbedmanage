@@ -44,26 +44,26 @@ const lantai2Beds = [
   { bedCode: 'TU2', floor: 2, section: 'PAPILA', position: 7 },
 ];
 
-// Lantai 3 bed layout (matching the floor map)
+// Lantai 3 bed layout (updated numbering)
 const lantai3Beds = [
   // Papila Room (6 beds)
-  { bedCode: 'B33', floor: 3, section: 'PAPILA', position: 1 },
-  { bedCode: 'B34', floor: 3, section: 'PAPILA', position: 2 },
-  { bedCode: 'B32', floor: 3, section: 'PAPILA', position: 3 },
-  { bedCode: 'B35', floor: 3, section: 'PAPILA', position: 4 },
-  { bedCode: 'B31', floor: 3, section: 'PAPILA', position: 5 },
-  { bedCode: 'T36', floor: 3, section: 'PAPILA', position: 6 },
+  { bedCode: 'B29', floor: 3, section: 'PAPILA', position: 1 },
+  { bedCode: 'B30', floor: 3, section: 'PAPILA', position: 2 },
+  { bedCode: 'B28', floor: 3, section: 'PAPILA', position: 3 },
+  { bedCode: 'B31', floor: 3, section: 'PAPILA', position: 4 },
+  { bedCode: 'B27', floor: 3, section: 'PAPILA', position: 5 },
+  { bedCode: 'B32', floor: 3, section: 'PAPILA', position: 6 },
 
   // Medula Room (4 beds)
-  { bedCode: 'T38', floor: 3, section: 'MEDULA', position: 1 },
-  { bedCode: 'T39', floor: 3, section: 'MEDULA', position: 2 },
-  { bedCode: 'T37', floor: 3, section: 'MEDULA', position: 3 },
-  { bedCode: 'A40', floor: 3, section: 'MEDULA', position: 4 },
+  { bedCode: 'T34', floor: 3, section: 'MEDULA', position: 1 },
+  { bedCode: 'T35', floor: 3, section: 'MEDULA', position: 2 },
+  { bedCode: 'T33', floor: 3, section: 'MEDULA', position: 3 },
+  { bedCode: 'A36', floor: 3, section: 'MEDULA', position: 4 },
 
   // Korteks Room (3 beds)
-  { bedCode: 'T B43', floor: 3, section: 'KORTEKS', position: 1 },
-  { bedCode: 'B B42', floor: 3, section: 'KORTEKS', position: 2 },
-  { bedCode: 'A B41', floor: 3, section: 'KORTEKS', position: 3 },
+  { bedCode: 'BB39', floor: 3, section: 'KORTEKS', position: 1 },
+  { bedCode: 'BB38', floor: 3, section: 'KORTEKS', position: 2 },
+  { bedCode: 'AB37', floor: 3, section: 'KORTEKS', position: 3 },
 ];
 
 async function main() {
